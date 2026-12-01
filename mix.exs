@@ -76,7 +76,8 @@ defmodule Phoenix.LiveView.MixProject do
       {:bandit, "~> 1.5", only: :e2e},
       {:ecto, "~> 3.11", only: [:docs, :e2e]},
       {:phoenix_ecto, "~> 4.5", only: :e2e},
-      {:playwright, "~> 1.65.0-rc.3", hex: :playwright_ex, only: :e2e}
+      {:playwright,
+       github: "ftes/playwright_ex", ref: "abd35a1ae9820a0513687132f552790fdb884265", only: :e2e}
     ]
   end
 
