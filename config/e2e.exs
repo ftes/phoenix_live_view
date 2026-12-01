@@ -10,7 +10,8 @@ config :playwright, :test,
   ignore_https_errors: true,
   trace: :retain_on_failure,
   screenshot: :only_on_failure,
-  output_dir: "test/e2e/test-results"
+  output_dir: "test/e2e/test-results",
+  capture_stdout: false
 
 # All browsers in one run: test_helper.exs runs half the schedulers' modules at once, and each
 # browser keeps that many workers warm, so a module never restarts another browser's.
